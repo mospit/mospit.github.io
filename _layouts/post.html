@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <p class="kicker"><a href="/#journal">Journal</a>{% if page.tags.size > 0 %} <span class="dot">&middot;</span> {{ page.tags | join: ", " }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="meta">
+      <span class="author">{{ page.author }}</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% if page.read_time %}<span>{{ page.read_time }}</span>{% endif %}
+    </p>
+  </header>
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer">
+    <nav class="post-nav" aria-label="Journal entries">
+      {%- comment -%}Dates are shown so the direction of each link is unambiguous.{%- endcomment -%}
+      {% if page.previous %}
+      <a class="newer" href="{{ page.previous.url }}">&larr; {{ page.previous.title }}<br><span class="nav-date">{{ page.previous.date | date: "%B %-d, %Y" }}</span></a>
+      {% endif %}
+      {% if page.next %}
+      <a class="older" href="{{ page.next.url }}">{{ page.next.title }} &rarr;<br><span class="nav-date">{{ page.next.date | date: "%B %-d, %Y" }}</span></a>
+      {% endif %}
+    </nav>
+    <p><a class="more" href="/#journal">All journal entries</a></p>
+  </footer>
+</article>

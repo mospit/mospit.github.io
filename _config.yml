@@ -1,0 +1,20 @@
+# Site configuration for Jekyll on GitHub Pages.
+# Adding a post needs no changes here: drop a file in _posts/ (see README.md).
+title: Marcus Clark
+tagline: Building adaptive game AI in Unity
+description: >-
+  Marcus Clark is a Computer Science M.S. student at Full Sail University.
+  This portfolio follows DynaMind, his capstone project: an on-device
+  adaptive opponent intelligence engine for Unity games.
+author: Marcus Clark
+email: mjclark2@student.fullsail.edu
+github_username: mospit
+url: "https://mospit.github.io"
+baseurl: ""
+
+markdown: kramdown
+permalink: /journal/:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - .gitignore

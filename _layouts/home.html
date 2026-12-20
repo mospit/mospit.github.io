@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<section class="hero">
+  <h1>{{ page.heading }}</h1>
+  <div class="lead">
+    {{ content }}
+  </div>
+  <p class="hero-links">
+    <a class="button" href="/projects/dynamind/">My capstone project</a>
+    <a class="button ghost" href="https://github.com/{{ site.github_username }}" rel="noopener">GitHub</a>
+    <a class="button ghost" href="mailto:{{ site.email }}">Email me</a>
+  </p>
+</section>
+
+<section class="feature" aria-labelledby="feature-heading">
+  <h2 id="feature-heading">Featured project</h2>
+  <article class="card feature-card">
+    <a class="feature-image" href="/projects/dynamind/">
+      <img src="/assets/img/arena-wave1.png" alt="The DynaMind combat sandbox in engine: red enemy capsules closing in on the player across a grey arena with cover blocks">
+    </a>
+    <div class="feature-body">
+      <h3><a href="/projects/dynamind/">DynaMind: adaptive opponent AI for Unity</a></h3>
+      <p>{{ site.data.feature.summary }}</p>
+      <ul class="facts">
+        <li><strong>Role</strong> solo developer, design through delivery</li>
+        <li><strong>Stack</strong> Unity 6, C#, ML-Agents, PyTorch, Python</li>
+        <li><strong>Status</strong> {{ site.data.feature.status }}</li>
+      </ul>
+      <p><a class="more" href="/projects/dynamind/">Read the project page &rarr;</a></p>
+    </div>
+  </article>
+</section>
+
+<section id="journal" class="journal" aria-labelledby="journal-heading">
+  <h2 id="journal-heading">Journal</h2>
+  <p class="section-note">One entry a month: a feature I built or a problem I solved, and what I learned from it.</p>
+  <ol class="post-list">
+    {% for post in site.posts %}
+    <li class="card post-card">
+      <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
+      <p class="meta">
+        <span class="author">{{ post.author }}</span>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+        {% if post.read_time %}<span>{{ post.read_time }}</span>{% endif %}
+      </p>
+      <p>{{ post.summary }}</p>
+      <p><a class="more" href="{{ post.url }}">Read entry &rarr;</a></p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>

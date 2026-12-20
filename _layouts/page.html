@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="page">
+  <header class="post-header">
+    <p class="kicker"><a href="/">Home</a> <span class="dot">&middot;</span> Projects</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+    <ul class="facts facts-row">
+      {% for item in page.facts %}
+      <li><strong>{{ item.label }}</strong> {{ item.value }}</li>
+      {% endfor %}
+    </ul>
+  </header>
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+</article>

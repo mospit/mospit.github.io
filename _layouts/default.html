@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.tagline }}{% endif %}</title>
+  <meta name="description" content="{% if page.summary %}{{ page.summary | strip_html | truncatewords: 45 }}{% else %}{{ site.description | strip_html | truncatewords: 45 }}{% endif %}">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap site-header-inner">
+      <a class="brand" href="/">{{ site.title }}</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/projects/dynamind/" {% if page.url contains "/projects/" %}class="active" aria-current="page"{% endif %}>Projects</a>
+        <a href="/#journal" {% if page.layout == "post" %}class="active" aria-current="page"{% endif %}>Journal</a>
+        <a href="https://github.com/{{ site.github_username }}" rel="noopener">GitHub</a>
+        <a href="mailto:{{ site.email }}">Email</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; {{ site.time | date: "%Y" }} {{ site.author }}. Built with Jekyll and GitHub Pages.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Shown on the home page's featured-project card.
+summary: >-
+  An on-device opponent intelligence engine for Unity games, in progress.
+  It is designed so enemy NPCs classify how each player fights, pick
+  counter-tactics, and steer difficulty in real time, with no cloud services.
+  So far: a playable combat sandbox with validated telemetry, with an
+  evaluation harness and a moderated player study to follow.
+status: Milestone 2 of 8 complete, a playable combat sandbox with validated telemetry
