@@ -110,7 +110,7 @@ My use of time this month was uneven. I front-loaded documents and back-loaded c
 
 Earlier coursework in machine learning and computer vision shows up here in one specific way. It taught me to think about features before models. The telemetry schema is the feature-engineering layer for everything the opponent model will learn, which is why it deserved this much scrutiny.
 
-This month my advisor, Dr. Gary, and I agreed on the scope for Milestone 2, and I sent him the build and my draft IRB documents for review.
+This month I did not receive feedback from my advisor, Dr. Gary. I followed the Milestone 2 scope already set out in my high-level design document and went ahead without it, because waiting would have cost me the milestone. That was the right call for the deadline, and it is also a risk: the independent reviews I asked for on the code are not the same as an advisor's check on direction. Getting that feedback before Milestone 3 is my first priority for next month.
 
 Am I ready for the next phase? The foundation is. Milestone 3 is the scripted baseline AI and the first version of the evaluation harness, and it depends on trustworthy logs, which now exist. The part I am less ready for is the reinforcement-learning core in Milestones 4 and 5. I have no production experience there, and that is where the schedule risk in my plan sits.
 
